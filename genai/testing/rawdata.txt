@@ -1,0 +1,108 @@
+----- PNR ----
+
+{
+  "bookingRef": "EXWRT6",
+  "passengers": [
+    "SRI/JAIM (CHD)",
+    "KY/ABC (ADT)",
+    "DEMO/JAIM (ADT)",
+    "INFSRI/JAIM/06FEB26"
+  ],
+  "flights": [
+    {
+      "flightNumber": "DL 3991",
+      "route": "SEA-SFO",
+      "date": "11JUN26",
+      "time": "1752-2019",
+      "class": "Economy (T)"
+    },
+    {
+      "flightNumber": "SQ 033",
+      "route": "SFO-SIN",
+      "date": "11JUN26",
+      "time": "2220-0525+2",
+      "class": "Premium Economy (L)"
+    },
+    {
+      "flightNumber": "EY 031",
+      "route": "AUH-CDG",
+      "date": "02AUG26",
+      "time": "0535-1055",
+      "class": "Economy (Q)"
+    }
+  ],
+  "ticketNumbers": [
+    "618-2475949145",
+    "618-2475949146",
+    "618-2475949144",
+    "618-2475949147",
+    "607-6320108412",
+    "607-6320108413",
+    "607-6320108414",
+    "607-6320108415"
+  ],
+  "fare": [
+    "EUR 469.26",
+    "EUR 569.26",
+    "EUR 569.26",
+    "EUR 146.62"
+  ],
+  "issueDate": "22MAY26"
+}
+
+
+
+----- Email ----
+{
+  "bookingRef": "EXWRT6",
+  "passengers": [
+    "ABC TEST (ADT)",
+    "JAIM TESTHAI (ADT)",
+    "JAIM SRI (INF)",
+    "JAIM SRI (CHD)"
+  ],
+  "flights": [
+    {
+      "flightNumber": "DL 3991",
+      "route": "SEA-SFO",
+      "date": "11 June 2026",
+      "time": "17:52 - 20:19",
+      "class": "Economy (T)"
+    },
+    {
+      "flightNumber": "SQ 33",
+      "route": "SFO-SIN",
+      "date": "11 June 2026",
+      "time": "22:20 - 05:25 (+2)",
+      "class": "Premium Economy (L)"
+    },
+    {
+      "flightNumber": "EY 31",
+      "route": "AUH-CDG",
+      "date": "02 August 2026",
+      "time": "05:35 - 10:55",
+      "class": "Economy (Q)"
+    }
+  ],
+  "ticketNumbers": [
+    "618-2475949145",
+    "618-2475949146",
+    "618-2475949144",
+    "618-2475949147",
+    "607-6320108412",
+    "607-6320108413",
+    "607-6320108414",
+    "607-6320108415"
+  ],
+  "fare": [
+    "EUR 1361.00",
+    "EUR 1361.00",
+    "EUR 137.00",
+    "EUR 1020.00",
+    "EUR 469.26",
+    "EUR 569.26",
+    "EUR 569.26",
+    "EUR 146.62"
+  ],
+  "issueDate": "22 May 26"
+}

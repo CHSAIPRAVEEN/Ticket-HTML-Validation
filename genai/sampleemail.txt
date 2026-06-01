@@ -1,0 +1,1058 @@
+<!--Printing Office and Org data--><!--Issuing Information--><!-- Minirules info check--><!--Language First--><!--Language First End--><!--Function Language Second--><!--Function Language Second End--><!--Function Language First--><!--Function Language First End--><!-- Send address from RMZ remarks--><!--Customer--><!--Brand--><!--Agency Address--><!--Agency Address Ends--><!-- Add server parameters --><!--Fetching Issuing Office--><!--Fetching Issuing Office--><!-- Add server parameters --><!--NDC Flag Starts--><!--NDC Flag Ends--><!-- CIT function --><!--Date--><!--Initialization--><!--for CIT initialization--><!-- Retrieve variable from description file --><!--End Initialization--><!--Printing user--><!--Printing user--><!--OfficeTranslationsExist--><!--EndOfficeTranslationsExist--><!--POSTranslationsExist--><!--EndPOSTranslationsExist--><!--AirlineTranslationsExist--><!--EndAirlineTranslationsExist--><!--ARPTranslationsExist--><!--EndARPTranslationsExist--><!--CountryTranslationsExist--><!--EndCountryTranslationsExist--><!--EndIs TCH--><!--End Printing user--><!--EndPrinting user--><!--Issuing user--><!--Issuing user--><!--OfficeTranslationsExist--><!--EndOfficeTranslationsExist--><!--POSTranslationsExist--><!--EndPOSTranslationsExist--><!--AirlineTranslationsExist--><!--EndAirlineTranslationsExist--><!--ARPTranslationsExist--><!--EndARPTranslationsExist--><!--CountryTranslationsExist--><!--EndCountryTranslationsExist--><!--Is TCH--><!--EndIs TCH--><!--End Issuing user--><!--EndIssuing user--><!--User--><!--End User--><!doctype html><html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=Windows-1252"><title>TRP ADTD</title>  
+   
+  <!--[if !mso]><!--> 
+  <meta http-equiv="X-UA-Compatible" content="IE=9; IE=8; IE=7; IE=EDGE"> 
+  <!--<![endif]--> 
+  <meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=no;"> 
+  <style>
+
+
+body {
+
+
+    margin: 0 !important;
+
+
+    padding: 0;
+
+
+    background-color: #ffffff;
+
+
+}
+
+
+table { border-spacing: 0;
+
+
+border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;}
+
+
+table td {border-collapse: collapse;}
+
+
+
+
+
+.ExternalClass, .ExternalClass p, .ExternalClass span, .ExternalClass font, .ExternalClass td, .ExternalClass div {line-height: 100%;}
+
+
+p {margin:0; padding:0; margin-bottom:0;}
+
+
+td{padding:0;}
+
+
+.hideMob{display:table-cell;}
+
+
+.logoImage{width:100%;}
+
+
+.hideDesk{display:none;}
+
+
+.outerPad{padding-bottom:10px;}
+
+
+.head{font-size: 26px;line-height: 29px;}     
+
+
+.overWrite{display:inline !important} 
+
+
+hr{background-color:black;}
+
+
+.fontSize{font-size:14px;}
+
+
+.wrapper{Margin: 0 auto;width: 100%;}
+
+
+
+
+
+.HLogo{height:150px;}
+
+
+.column1{width:100%;max-width:470px;display:inline-block;}
+
+
+.column2{width:100%;max-width:540px;display:inline-block;}
+
+
+.column3{width:100%;max-width:265px;display:inline-block;}
+
+
+.column{width:100%;max-width:265px;display:inline-block;vertical-align:top}
+
+
+a[x-apple-data-detectors]{ color: inherit !important; text-decoration: none !important; font-size: inherit !important; font-family: inherit !important; font-weight: inherit !important; line-height: inherit !important; }
+
+
+
+
+
+.outerTableWidth{width:718px;}
+
+
+                                                                 
+
+
+@media only screen and (max-width:718px){
+
+
+.hideMob{display:none !important;}
+
+
+.logoImage{width:35%;}
+
+
+.overWrite1{display:inline !important}                                                                           
+
+
+.head{font-size:22px;line-height:25px;}
+
+
+.hideDesk{display:table-cell;}
+
+
+.HLogo{height:75px !important;}
+
+
+.fontSize{font-size:12px;line-height:18px;}
+
+
+.outerTableWidth{width:100%;}
+
+
+}
+
+
+
+
+
+@media only screen and (min-width: 718px){
+
+
+.logoImage{width:100%;}
+
+
+.hideDesk{display:none;}
+
+
+.outerTableWidth{width:718px;}
+
+
+.outerPad{padding-bottom:10px;}
+
+
+.head{font-size: 22px;line-height: 25px;}                            
+
+
+}
+
+
+
+
+
+</style> 
+ </head> 
+ <body style="padding-bottom: 0px; line-height: 14px;background-color: #ffffff; margin: 0px; padding-left: 0px; padding-right: 0px; font-family: Arial,Helvetica,sans-serif; color:black; font-size: 12px; paddding-top: 0px"> 
+  <!--Outer structure--> 
+  <!--[if (gte mso 9)|(IE)]>
+
+
+<table width="718" align="left">
+
+
+<tr>
+
+
+<td>
+
+
+<![endif]--> 
+  <table class="outerTableWidth" border="0" cellspacing="0" cellpadding="0" align="left" width="100%"> 
+   <tbody>
+    <tr> 
+     <td> <p hidden="" style="font-size: 0pt; color: white"> en</p><p hidden="" style="font-size: 0pt; color: white"> </p><p hidden="" style="font-size: 0pt; color: white"> TEST/ONE 11APR2026 DEL ADD </p>
+      <table border="0" cellspacing="0" cellpadding="0" align="left" class="outerTableWidth">  
+       <!-- Send address from RMZ remarks--> 
+       <!--dmarc changes  -->   
+       <tbody>
+        <tr> 
+         <td align="center" width="100%"> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:10px;border-collapse:collapse;width:100%; background-color:white"> 
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="left" width="100%"> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding-top:5px;font-size:14px;border-collapse:collapse;width:100%;"> 
+           <tbody>
+            <tr> 
+             <td style="padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+             <td style="padding-left:3px;padding-right:0px;padding-bottom:0;padding-top:5px;width:5%;" valign="top"></td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <!--Package Table--> 
+          <!--Flight Table--> 
+          <!--Vat suppress Logic--> 
+          <!--Date format--> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#072460"> 
+           <tbody>
+            <tr> 
+             <td style="padding-top:10px;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:15pt;color:#FFFFFF" class="outerPad" valign="top"> <b>Electronic Ticket Receipt</b> </td> 
+             <td> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#072460"> 
+               <tbody>
+                <tr> 
+                 <td style="font-family:Arial;font-size:10pt;color:#FFFFFF;padding-top:5px;width:45%"> <b>Booking ref</b> </td> 
+                 <td style="font-family:Arial;font-size:10pt;color:#FFFFFF;padding-top:5px;"> <b> EO5RC7 </b> &nbsp;</td> 
+                 <td style="font-family:Arial;padding-top:5px;padding-right:10px;font-size:9pt" align="right"> <a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcheckmytrip.app.link%2FretrieveV2%3FR%3DKcGCCO85Y8bQQWPrlpU26AVyAJwyPFpMvTUB7kDihM9UOJ2gi8bIpKX76FgAt4FjJplnU9OpzjZ51X3_z720PRyRKj-SAkgS-MzOFQ-uY-0TsWyo0SNo9eK9XwjURLy458pMyl-tlYSsj4n9_8ixBRhfIo3pBFoKmv8gbVEJzIE%26N%3DvfRNrNA9chUwDCURm2UoRNrdX3_6moFcgVa5deVZNqFIOyzl6KKqfwUJnUdq3Kb3xa70gP_3345FVWQNv2mdcaq_xHOpei-oBFCG5j7f-P9P382F1DvR2iFQH-VuMM5okOETeL6s6tgRfBlmdZeEmsyq3mwiQN4bdx78qlwSakQ%26F%3DNtHeObzeVh-EMp0gz5uiuUKhZWFEXuXKmGHGm7WOv6k5Th8GECKgZIwcF7PnLc64iDog3ok_lX7uIfz8MkXq7XsPppgGAP09C_5JhFu5MBYuT6sTKjf0biU-IDee3BgPTdHFIEOy-LJ81-r5xNoSg9n_wI06P6C-gun6GMdynfI%26E%3DJMZje_4pK7pGgfpoTfOYLvzAac--5KarYsuk-hCzxbluQwLoNVwbetYk21Hxzg9PzrFDfvjBWfCR46iJdLF2IUB4j2X4Mfi257RiWrdKkqVgd1Z5WwCWJqeXrhhLWqDCVblHfEVbGdo0iF2TrATnKFeR8FRwJl5x8ZlKRg2Rhhw&amp;data=05%7C02%7Cch.saipraveen%40amadeus.com%7Ce3a4af9c6bc04414765308de7f3a2d77%7Cb3f4f7c272ce4192aba4d6c7719b5766%7C0%7C0%7C639088085017034908%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=GDmVc5pOXtAqtBfttOxQRc26jtNd9E60bcLylJIhPfs%3D&amp;reserved=0" originalsrc="https://checkmytrip.app.link/retrieveV2?R=KcGCCO85Y8bQQWPrlpU26AVyAJwyPFpMvTUB7kDihM9UOJ2gi8bIpKX76FgAt4FjJplnU9OpzjZ51X3_z720PRyRKj-SAkgS-MzOFQ-uY-0TsWyo0SNo9eK9XwjURLy458pMyl-tlYSsj4n9_8ixBRhfIo3pBFoKmv8gbVEJzIE&amp;N=vfRNrNA9chUwDCURm2UoRNrdX3_6moFcgVa5deVZNqFIOyzl6KKqfwUJnUdq3Kb3xa70gP_3345FVWQNv2mdcaq_xHOpei-oBFCG5j7f-P9P382F1DvR2iFQH-VuMM5okOETeL6s6tgRfBlmdZeEmsyq3mwiQN4bdx78qlwSakQ&amp;F=NtHeObzeVh-EMp0gz5uiuUKhZWFEXuXKmGHGm7WOv6k5Th8GECKgZIwcF7PnLc64iDog3ok_lX7uIfz8MkXq7XsPppgGAP09C_5JhFu5MBYuT6sTKjf0biU-IDee3BgPTdHFIEOy-LJ81-r5xNoSg9n_wI06P6C-gun6GMdynfI&amp;E=JMZje_4pK7pGgfpoTfOYLvzAac--5KarYsuk-hCzxbluQwLoNVwbetYk21Hxzg9PzrFDfvjBWfCR46iJdLF2IUB4j2X4Mfi257RiWrdKkqVgd1Z5WwCWJqeXrhhLWqDCVblHfEVbGdo0iF2TrATnKFeR8FRwJl5x8ZlKRg2Rhhw" style="color:#FFFFFF">CheckMyTrip App</a> &nbsp;</td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#072460"> 
+               <tbody>
+                <tr> 
+                 <td style="font-family:Arial;padding-top:5px;padding-right:10px;font-size:9pt" align="right"> &nbsp;</td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#072460"> 
+               <tbody>
+                <tr> 
+                 <td style="font-family:Arial;font-size:10pt;color:#FFFFFF;padding-top:5px;width:45%"> <b>Document Issue Date</b> </td> 
+                 <td style="font-family:Arial;font-size:10pt;color:#FFFFFF;padding-top:5px;"> <b>11 March 26</b> </td> 
+                 <td style="font-family:Arial;padding-top:5px;padding-right:10px;font-size:9pt" align="right"> <a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fbags.amadeus.com%2FDisplay.aspx%3Fr%3D%26n%3DTEST&amp;data=05%7C02%7Cch.saipraveen%40amadeus.com%7Ce3a4af9c6bc04414765308de7f3a2d77%7Cb3f4f7c272ce4192aba4d6c7719b5766%7C0%7C0%7C639088085017071974%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=zisD1gp%2FMsrYzugaHNcuGSj6%2FcBn0iSCaiYVDiMMRDA%3D&amp;reserved=0" originalsrc="https://bags.amadeus.com/Display.aspx?r=&amp;n=TEST" style="color:#FFFFFF">Baggage</a> &nbsp;</td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#072460"> 
+              </table> </td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:10px;border-collapse:collapse;width:100%; background-color:#072460"> 
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:10px;border-collapse:collapse;width:100%; background-color:#072460"> 
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <!--Agency Address--> 
+          <!--Agency Address Ends--> 
+          <!-- CIT function --> 
+          <!--Function Display Printing Office Info--> 
+          <!--Function Display Printing Office Info Ends--> 
+          <!--Office Onfo dynamic--> 
+          <!--Step 1--> 
+          <!--Step 2--> 
+          <!--Step 3--> 
+          <!--Step 4--> 
+          <!--Step 5--> 
+          <!--Step 6--> 
+          <!--Step 7--> 
+          <!--Step 9--> 
+          <!--Step 10--> 
+          <!--Step 11--> 
+          <!--Step 12--> 
+          <!--Step 13--> 
+          <!--Office Onfo dynamic ends--> 
+          <!--Suppress Conditions--> 
+          <!--HTML IATA and AAN suppress--> 
+          <!--HTML IATA and AAN suppress end--> 
+          <!--Suppress Conditions End--> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding-bottom:5px;font-size:14px;border-collapse:collapse;width:100%;background-color:#B6BBBD;"> 
+           <tbody>
+            <tr> 
+             <td width="50%"> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%"> 
+               <tbody>
+                <tr> 
+                 <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> Agency </td> 
+                 <td style="padding-top:10px;width:65%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b>HOLIDAYZ</b><br> <b>GM17, RAJDANGA MAIN ROAD</b><br> <b>KOLKATA PIN 700107</b> </td> 
+                </tr> 
+                <tr> 
+                 <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> Telephone </td> 
+                 <td style="padding-top:10px;width:65%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b>+919874455044</b> </td> 
+                </tr> 
+                <tr> 
+                 <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> Email </td> 
+                 <td style="padding-top:10px;width:65%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b><a href="mailto:holidayztravels2021@gmail.com">holidayztravels2021@gmail.com</a></b> </td> 
+                </tr> 
+                <tr> 
+                 <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> IATA </td> 
+                 <td style="padding-top:10px;width:65%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b>14012386</b> </td> 
+                </tr> 
+                <tr> 
+                 <td colspan="2" style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b></b> </td> 
+                </tr> 
+               </tbody>
+              </table> </td> 
+             <td width="50%" valign="top"> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" valign="top"> 
+               <tbody>
+                <tr> 
+                 <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460;" class="outerPad" valign="top"> Agent </td> 
+                 <td style="padding-top:10px;width:65%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460;" class="outerPad" valign="top"> <b>0022</b> </td> 
+                </tr> 
+               </tbody>
+              </table> </td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <!--Flight Table--> 
+          <table align="left" border="0" cellpadding="0" cellspacing="0"> 
+           <tbody>
+            <tr> 
+             <td align="center" width="100%" style="line-height:5px;height:5px;"> &nbsp; </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#B6BBBD"> 
+           <tbody>
+            <tr> 
+             <td style="padding-top:10px;width:40%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b>Traveler</b> </td> 
+             <td style="padding-top:10px;width:25%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b>Ticket number</b> </td> 
+             <td style="padding-top:10px;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> <b>Issuing Airline</b> </td> 
+            </tr> 
+            <!--Formatting done For Infant Age CR--> 
+            <!--Formatting ends For Infant Age CR--> 
+            <tr> 
+             <td style="padding-top:10px;width:40%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> One Test </td> 
+             <td style="padding-top:10px;width:25%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> 071-2788828578 </td> 
+             <td style="padding-top:10px;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> 
+              <!--Package Information--> Ethiopian Airlines </td> 
+            </tr> 
+            <!--Formatting done For Infant Age CR--> 
+            <!--Formatting ends For Infant Age CR--> 
+            <tr> 
+             <td style="padding-top:10px;width:40%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> Two Test </td> 
+             <td style="padding-top:10px;width:25%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> 071-2788828579 </td> 
+             <td style="padding-top:10px;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> 
+              <!--Package Information--> Ethiopian Airlines </td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="left" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#B6BBBD"> 
+           <tbody>
+            <tr> 
+             <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> </td> 
+            </tr> 
+            <tr> 
+             <td style="padding-top:10px;width:35%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> </td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> <a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fuat.advertising.media-solutions.aaas.amadeus.com%2Fad-link%2Fv2%3Fc%3D9a2babc3-2716-49c5-8342-b00f4c2bf422&amp;data=05%7C02%7Cch.saipraveen%40amadeus.com%7Ce3a4af9c6bc04414765308de7f3a2d77%7Cb3f4f7c272ce4192aba4d6c7719b5766%7C0%7C0%7C639088085017094610%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=7o685%2BLt0%2FdT7iiLcL2f4pY%2FZXZqNFZ53t4NMXg8kDw%3D&amp;reserved=0" originalsrc="https://uat.advertising.media-solutions.aaas.amadeus.com/ad-link/v2?c=9a2babc3-2716-49c5-8342-b00f4c2bf422" target="_blank"><img src="https://UAT.advertising.media-solutions.aaas.amadeus.com/ad-media/v2?c=9a2babc3-2716-49c5-8342-b00f4c2bf422&amp;data=kb4VGeg299Ed1IdcK6qxp7CqbwAqYezlN-oF-f7TgC66bXSh4b4vpKlfNp0rkvONB5qBwuYGTC1M-Cc29iOxCJKiHW_Vw9cmTX1AkO-GYJl1ukgAafvo7GwLjiNEDyGDLah8F3qrK-FvgEVa7m72ZTlt1us_HL920fYPpMdf6grHsdO58L6pm58okoHoimNcHOwufMAdHq-ic4aihnvF1ibIv7NmtLT-abWRSpZ1yOpKiyY2C3VDU1PchrVom4dWGz-F" width="728" height="90"></a> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> <br>
+          <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;border-collapse:collapse;width:100%;font-size:12pt;font-family:Arial;color:#072460;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td style="padding-top:5px;padding-left:5px;"> <b> Itinerary</b> </td> 
+            </tr>  
+           </tbody>
+          </table> 
+          <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;border-collapse:collapse;width:100%;font-size:8pt;font-family:Arial;color:#072460;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td style="width:100%"> 
+              <table align="left" border="0" cellpadding="0" cellspacing="0" class="outerTableWidth"> 
+               <tbody>
+                <tr> 
+                 <td style="padding-bottom:5px;padding-left:5px;font-size:9pt;font-family:Arial;color:#072460;"> <b> Saturday 11 April 2026 </b> </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="background-color:#F1F2F5"> 
+               <tbody>
+                <tr> 
+                 <td style="padding-top:5px;padding-left:5px;padding-bottom:5px;width:7%;background-color:#F1F2F5" valign="top"> 
+                  <div style="text-align:left;border:0px;border-style:none;margin-bottom:2.5px;background-color:#F1F2F5"> 
+                   <img src="https://www.mrs-test.amadeus.net/1ASIHMRSEXTU/mrspvd/urln/1A/ADTD/IMAGE/TRPADTDFLIGHT.png?">
+                   <br> 
+                  </div> 
+                  <div style="text-align:left;border:0px;border-style:none;margin-bottom:2.5px;background-color:#F1F2F5"> 
+                   <img style="border-style: none" src="https://www.mrs-test.amadeus.net/1ASIHMRSEXTU/mrspvd/urln/1A/ADTD/IMAGE/pvd-airline-ET-36.png? "> 
+                  </div> 
+                  <div style="text-align:left;border:0pt;border-style:none;padding-top:5px;margin-bottom:2.5px;background-color:#F1F2F5"> 
+                   <a style="font-size:8pt;font-family:Arial;color:#072460" href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdx.ci21.prod.aws.sabre.com%2Fdx%2FETCI%2F%23%2Fcheck-in%2Fstart%3Flocale%3Den-GB%26searchOption%3DPNR%26pnr%3DJRJUWZ%26lastName%3DTEST%26lang%3Den_GB&amp;data=05%7C02%7Cch.saipraveen%40amadeus.com%7Ce3a4af9c6bc04414765308de7f3a2d77%7Cb3f4f7c272ce4192aba4d6c7719b5766%7C0%7C0%7C639088085017114647%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=pZl0Z4zD3STqjxhGT18yd66lad1ILtCK9dgrSXF%2B6DU%3D&amp;reserved=0" originalsrc="https://dx.ci21.prod.aws.sabre.com/dx/ETCI/#/check-in/start?locale=en-GB&amp;searchOption=PNR&amp;pnr=JRJUWZ&amp;lastName=TEST&amp;lang=en_GB"> <u> Check-in </u> </a> 
+                  </div> </td> 
+                 <td style="padding-left:10px;padding-top:5px;font-size:13px;width:93%;background-color:#F1F2F5" valign="top" width="93%"> 
+                  <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+                   <tbody>
+                    <tr> 
+                     <td valign="top" style="padding-bottom:5px;font-size:9pt;font-family:Arial;color:#072460;"><b> Ethiopian Airlines ET 687 (Operated By Ethiopian Airlines, ET) </b></td> 
+                    </tr> 
+                   </tbody>
+                  </table> 
+                  <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%" style="font-size:8pt;font-family:Arial;color:#072460;"> 
+                   <tbody>
+                    <tr> 
+                     <td valign="top" style="width:12%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;" width="15%"><b> Departure</b></td> 
+                     <td valign="top" style="width:13%;font-size:8pt;font-family:Arial;color:#072460;" width="10%"> <b> 11 April </b> </td> 
+                     <td valign="top" style="width:12%;font-size:8pt;font-family:Arial;color:#072460;" width="12%"> <b>&nbsp;&nbsp;02:30 </b></td> 
+                     <td valign="top" style="width:31%;font-size:8pt;font-family:Arial;color:#072460;" width="31%"> <b> INDIRA GANDHI INTL DELHI </b> </td> 
+                     <td valign="top" style="width:31%;font-size:8pt;font-family:Arial;color:#072460;" width="31%"> <b> Terminal : 3 </b> </td> 
+                    </tr> 
+                    <tr> 
+                     <td valign="top" style="width:12%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;" width="15%"> <b>Arrival</b> </td> 
+                     <td valign="top" style="width:13%;font-size:8pt;font-family:Arial;color:#072460;" width="10%"><b> 11 April </b> </td> 
+                     <td valign="top" style="width:12%;font-size:8pt;font-family:Arial;color:#072460;" width="12%"> <b>&nbsp;&nbsp;06:30 </b> </td> 
+                     <td valign="top" style="width:32%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;" width="32%"> <b> BOLE INTL ADDIS ABABA </b> </td> 
+                     <td valign="top" style="width:31%;font-size:8pt;font-family:Arial;color:#072460;" width="31%"> <b>Terminal : 2</b> </td> 
+                    </tr> 
+                   </tbody>
+                  </table> 
+                  <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+                   <tbody>
+                    <tr> 
+                     <td width="68%"> 
+                      <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+                       <tbody>
+                        <tr> 
+                         <td valign="top" style="width:55%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;"><b>Duration</b></td> 
+                         <td valign="top" style="width:45%;font-size:8pt;font-family:Arial;color:#072460;" width="70%"> 06:30h (Non Stop) &nbsp;&nbsp;&nbsp;<b> </b> </td> 
+                        </tr> 
+                        <tr> 
+                         <td valign="top" style="width:30%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;" width="30%"><b>Class</b></td> 
+                         <td valign="top" style="width:70%;font-size:8pt;font-family:Arial;color:#072460;" width="70%"> Economy (Y) </td> 
+                        </tr> 
+                        <tr> 
+                         <td valign="top" style="width:30%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;" width="30%"> <b>Booking Status</b> </td> 
+                         <td valign="top" style="width:70%;font-size:8pt;font-family:Arial;color:#072460;" width="70%"> Confirmed </td> 
+                        </tr> 
+                        <tr> 
+                         <td valign="top" style="width:30%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;" width="30%"> <b>Equipment</b> </td> 
+                         <td valign="top" style="width:70%;font-size:8pt;font-family:Arial;color:#072460;" width="70%"> 787 All Series Passenger </td> 
+                        </tr> 
+                        <tr> 
+                         <td valign="top" style="width:37.5%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;"> <b>Airline Contact</b> </td> 
+                         <td valign="top" style="font-size:8pt;font-family:Arial;color:#072460;"> Indira Gandhi Intl - 1098 1/3 </td> 
+                        </tr> 
+                        <tr> 
+                         <td valign="top" style="width:37.5%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;"> </td> 
+                         <td valign="top" style="font-size:8pt;font-family:Arial;color:#072460;"> Bole Intl - 517 000 / 616 666 </td> 
+                        </tr> 
+                       </tbody>
+                      </table> </td> 
+                     <td valign="top" style="text-align:right;padding-right:15px;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;"> 
+                      <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+                      </table> </td> 
+                    </tr> 
+                   </tbody>
+                  </table> 
+                  <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+                   <tbody> 
+                    <tr> 
+                     <td valign="top" style="width:37.25%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;"> <b>Baggage Allowance</b> </td> 
+                     <td valign="top" style="font-size:8pt;font-family:Arial;color:#072460;"> 2PC for Two Test <br>2PC for One Test </td> 
+                    </tr> 
+                    <tr> 
+                     <td valign="top" style="width:37.25%;padding-bottom:5px;font-size:8pt;font-family:Arial;color:#072460;"> <b>Flight Meal</b> </td> 
+                     <td valign="top" style="font-size:8pt;font-family:Arial;color:#072460;"> Meal </td> 
+                    </tr> 
+                   </tbody> 
+                  </table> </td> 
+                </tr> 
+               </tbody>
+              </table> </td> 
+            </tr> 
+            <!--SG OPTax Starts  --> 
+            <!--SG OPTax Ends  --> 
+            <!--US Mandate Starts  --> 
+            <!--US Mandate Ends  --> 
+            <!--CA Mandate Starts  --> 
+            <!--CA Mandate Ends  --> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+           <tbody>
+            <tr> 
+             <td colspan="13" style="font-family:Arial;font-size:8pt;color:#072460;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;" valign="top"> </td> 
+            </tr> 
+            <tr> 
+             <td colspan="13" style="font-family:Arial;font-size:8pt;color:#072460;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;background-color:#F1F2F5" valign="top"> <b>DEL - ADD</b><br> </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+           <tbody>
+            <tr> 
+             <td colspan="13" style="font-family:Arial;font-size:8pt;color:#072460;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;" valign="top"> </td> 
+            </tr> 
+            <tr> 
+             <td style="padding-top:10px;width:33%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> TEST/TWO<br><br> <img src="cid:NMC-INDIA_TRPFADTD04_ETR_35607_1.png"> </td> 
+             <td style="padding-top:10px;width:33%;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> TEST/ONE<br><br> <img src="cid:NMC-INDIA_TRPFADTD04_ETR_35607_2.png"> </td> 
+             <td style="padding-top:10px;padding-left:5px;padding-right:10px;padding-bottom:0;padding-top:5px;font-family:Arial;font-size:10pt;color:#072460" class="outerPad" valign="top"> </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <table align="left" border="0" cellpadding="0" cellspacing="0" width="100%"> 
+           <tbody>
+            <tr> 
+             <td colspan="13" style="font-family:Arial;font-size:8pt;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;" valign="top"> <b><br>Scan for check-in. Not to be used as boarding pass.</b> </td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td colspan="13" style="font-family:Arial;font-size:8pt;color:#072460;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;" valign="top"> <b>At check-in, you must show a photo ID and the FOID used as a reference at the time of booking.</b><br> </td> 
+            </tr> 
+            <tr> 
+             <td colspan="13" style="font-family:Arial;font-size:8pt;color:#072460;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;" valign="top"> <b>Please check airline's check-in procedures for this itinerary.</b> <br><br> </td> 
+            </tr> 
+            <!--#-- Disclaimer ends ----> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> </td> 
+        </tr> 
+        <tr> 
+         <td> 
+          <table width="100%" style="font-family:Arial;font-size:8pt;color:#072460;background-color:#FFFFFF;"> 
+           <tbody>
+            <tr> 
+             <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;background-color:#FFFFFF;padding-top:5px;padding-left:5px;padding-right:0px;" valign="top"> <b>Airline Booking Reference</b> </td> 
+             <td style="width:70%;font-family:Arial;font-size:8pt;color:#072460;background-color:#FFFFFF;padding-top:5px;padding-left:5px;padding-right:0px;padding-bottom:0px;" valign="top"> <b>ET/JRJUWZ</b> </td> 
+            </tr> 
+           </tbody>
+          </table> </td> 
+        </tr> 
+        <tr> 
+         <td align="center" width="100%"> 
+          <!--Receipt translations--> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td colspan="2" style="font-family:Arial;font-size:12pt;color:#072460;padding-top:10px;padding-left:5px;padding-right:6px;padding-bottom:0;padding-top:5px;" valign="top"> <b>Receipt</b><br> </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <!-- Function is NOF and Tour Code --> 
+          <!--Exchange Ticket Number Starts--> 
+          <!--Exchange Ticket Number Ends--> 
+          <!--Original Ticket Number Starts--> 
+          <!--Original Ticket Number Ends--> 
+          <!--Exchange Rate Starts--> 
+          <!--Exchange Rate Ends--> 
+          <!--Fare Calculation Starts--> 
+          <!--Fare Calculation Ends--> 
+          <!--Ticket Number Starts--> 
+          <!--Ticker Number Ends--> 
+          <!--Pax name Function call Starts--> 
+          <!--Pax name Function call Ends--> 
+          <!--Ticketed Date Starts--> 
+          <!--Ticketed Date Ends--> 
+          <!-- Air Fare Starts --> 
+          <!-- Total Tax FI Dynamic and VAT Amount FI Dynamic --> 
+          <!-- Total Tax FI Dynamic and VAT Amount FI Dynamic Ends --> 
+          <!--Air Fare Dynamic--> 
+          <!-- Air Fare Ends --> 
+          <!--Fare Equivalent Starts--> 
+          <!--Fare Equivalent Ends--> 
+          <!--NDC Disclaimer Starts--> 
+          <!--NDC Disclaimer Ends--> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#B6BBBD"> 
+           <tbody>
+            <tr> 
+             <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:30%" valign="top"> <b>&nbsp;Ticket number</b> </td> 
+             <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:18%" valign="top"> <b>: 071-2788828578</b> </td> 
+             <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:32%" valign="top"> <b> One Test(ADT)</b> </td> 
+             <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:20%" valign="top"> <b>Ticketed Date: 17Feb26</b> </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <!--Flight Summary Starts--> 
+          <!--Flight Summary Ends--> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td style="font-family:Arial;font-size:8pt;color:#072460;width:30%" valign="top"> <b>&nbsp;Form of payment</b> </td> 
+             <td style="font-family:Arial;font-size:8pt;color:#072460;width:70%" valign="top"> : CASH </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <table align="center" border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Fare Calculation</b> </td> 
+             <td style="width:0.8%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;padding-right:0px" valign="top"> : </td> 
+             <td style="width:69.2%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> DEL ET ADD1345.13NUC1345.13END ROE90.061759 </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Air Fare</b> </td> 
+             <td style="width:25%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : INR 121145 </td> 
+             <td style="width:25%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> </td> 
+             <td style="width:20%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <!--Fare Equivalent --> 
+          <!--Tax Info starts--> 
+          <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+           <tbody>
+            <tr> 
+             <td style="width:100%;font-family:Arial;font-size:8pt;color:#072460" valign="top"> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Tax</b> </td> 
+                 <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : INR 767IN </td> 
+                 <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> INR 6481K3 </td> 
+                 <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> INR 1283P2 </td> 
+                 <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> &nbsp; </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <!--Tax Info Ends--> 
+              <!--Airline Surcharges starts--> 
+              <!--Agent Remuneration Starts--> 
+              <!--Agent Remuneration Ends--> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:30%" valign="top"> <b>&nbsp;Airline Surcharges</b> </td> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> : INR 453YQ </td> 
+                 <!--Agent Remuneration Starts--> 
+                 <!--Agent Remuneration Ends--> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> INR 7291YR </td> 
+                 <!--Agent Remuneration Starts--> 
+                 <!--Agent Remuneration Ends--> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> INR 725YR </td> 
+                 <!--Agent Remuneration Starts--> 
+                 <!--Agent Remuneration Ends--> 
+                 <!--Agent Remuneration Starts--> 
+                 <!--Agent Remuneration Ends--> 
+                 <!--Agent Remuneration Starts--> 
+                 <!--Agent Remuneration Ends--> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> &nbsp; </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <!--Airline Surcharges Ends--> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <!--Agent Remuneration --> 
+               <!--Agent Remuneration --> 
+               <!--Airline Fee FI --> 
+               <!--Airline Fee FI --> 
+               <!--Discount Amt FI --> 
+               <!--Discount Amt FI --> 
+               <!--TCH VAT --> 
+               <!--TCH VAT --> 
+               <!--Interest Amt --> 
+               <!--Interest Amt --> 
+               <!--Included VAT --> 
+               <!--Included VAT --> 
+               <!--Total Amount --> 
+               <tbody>
+                <tr> 
+                 <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Total Amount</b> </td> 
+                 <td style="width:70%;padding-top:5px;"> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF;" width="100%"> 
+                   <tbody>
+                    <tr> 
+                     <td style="width:40%;font-family:Arial;font-size:8pt;color:#072460;" valign="top"> : INR 138145 </td> 
+                     <td style="width:60%;font-family:Arial;font-size:8pt;color:#072460;" valign="top"> &nbsp; </td> 
+                    </tr> 
+                   </tbody>
+                  </table> </td> 
+                </tr> 
+                <!--Total Amount --> 
+                <!--VAT and Service Fee Starts --> 
+                <!--VAT and Service Fee Ends  --> 
+                <tr> 
+                 <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;<b>Issuing Airline</b></b> </td> 
+                 <td style="width:70%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : ETHIOPIAN AIRLINES </td> 
+                </tr> 
+                <tr> 
+                 <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Restriction(s)/Endorsements</b> </td> 
+                 <td style="width:70%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : NON-ENDO/PENALTIES APPLY </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <!--OB Fee  Starts --> 
+              <!--OB Fee Ends  --> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <!--Fee Total  --> 
+               <!--Fee Total Ends --> 
+              </table> <br>
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="width:100%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;The fare that applies on the date of purchase is only valid for the entire itinerary and the specific travel dates mentioned on the ticket.</b> </td> 
+                </tr>  
+               </tbody>
+              </table> 
+              <!-- Function is NOF and Tour Code --> 
+              <!--Exchange Ticket Number Starts--> 
+              <!--Exchange Ticket Number Ends--> 
+              <!--Original Ticket Number Starts--> 
+              <!--Original Ticket Number Ends--> 
+              <!--Exchange Rate Starts--> 
+              <!--Exchange Rate Ends--> 
+              <!--Fare Calculation Starts--> 
+              <!--Fare Calculation Ends--> 
+              <!--Ticket Number Starts--> 
+              <!--Ticker Number Ends--> 
+              <!--Pax name Function call Starts--> 
+              <!--Pax name Function call Ends--> 
+              <!--Ticketed Date Starts--> 
+              <!--Ticketed Date Ends--> 
+              <!-- Air Fare Starts --> 
+              <!-- Total Tax FI Dynamic and VAT Amount FI Dynamic --> 
+              <!-- Total Tax FI Dynamic and VAT Amount FI Dynamic Ends --> 
+              <!--Air Fare Dynamic--> 
+              <!-- Air Fare Ends --> 
+              <!--Fare Equivalent Starts--> 
+              <!--Fare Equivalent Ends--> 
+              <!--NDC Disclaimer Starts--> 
+              <!--NDC Disclaimer Ends--> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#B6BBBD"> 
+               <tbody>
+                <tr> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:30%" valign="top"> <b>&nbsp;Ticket number</b> </td> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:18%" valign="top"> <b>: 071-2788828579</b> </td> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:32%" valign="top"> <b> Two Test(ADT)</b> </td> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;padding-Bottom:4px;width:20%" valign="top"> <b>Ticketed Date: 17Feb26</b> </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <!--Flight Summary Starts--> 
+              <!--Flight Summary Ends--> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;width:30%" valign="top"> <b>&nbsp;Form of payment</b> </td> 
+                 <td style="font-family:Arial;font-size:8pt;color:#072460;width:70%" valign="top"> : CASH </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <table align="center" border="0" cellpadding="0" cellspacing="0" height="100%" width="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Fare Calculation</b> </td> 
+                 <td style="width:0.8%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;padding-right:0px" valign="top"> : </td> 
+                 <td style="width:69.2%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> DEL ET ADD1345.13NUC1345.13END ROE90.061759 </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Air Fare</b> </td> 
+                 <td style="width:25%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : INR 121145 </td> 
+                 <td style="width:25%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> </td> 
+                 <td style="width:20%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> </td> 
+                </tr> 
+               </tbody>
+              </table> 
+              <!--Fare Equivalent --> 
+              <!--Tax Info starts--> 
+              <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+               <tbody>
+                <tr> 
+                 <td style="width:100%;font-family:Arial;font-size:8pt;color:#072460" valign="top"> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <tbody>
+                    <tr> 
+                     <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Tax</b> </td> 
+                     <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : INR 767IN </td> 
+                     <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> INR 6481K3 </td> 
+                     <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> INR 1283P2 </td> 
+                     <td style="width:17.5%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> &nbsp; </td> 
+                    </tr> 
+                   </tbody>
+                  </table> 
+                  <!--Tax Info Ends--> 
+                  <!--Airline Surcharges starts--> 
+                  <!--Agent Remuneration Starts--> 
+                  <!--Agent Remuneration Ends--> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <tbody>
+                    <tr> 
+                     <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:30%" valign="top"> <b>&nbsp;Airline Surcharges</b> </td> 
+                     <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> : INR 453YQ </td> 
+                     <!--Agent Remuneration Starts--> 
+                     <!--Agent Remuneration Ends--> 
+                     <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> INR 7291YR </td> 
+                     <!--Agent Remuneration Starts--> 
+                     <!--Agent Remuneration Ends--> 
+                     <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> INR 725YR </td> 
+                     <!--Agent Remuneration Starts--> 
+                     <!--Agent Remuneration Ends--> 
+                     <!--Agent Remuneration Starts--> 
+                     <!--Agent Remuneration Ends--> 
+                     <!--Agent Remuneration Starts--> 
+                     <!--Agent Remuneration Ends--> 
+                     <td style="font-family:Arial;font-size:8pt;color:#072460;padding-top:5px;width:17.5%" valign="top"> &nbsp; </td> 
+                    </tr> 
+                   </tbody>
+                  </table> 
+                  <!--Airline Surcharges Ends--> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <!--Agent Remuneration --> 
+                   <!--Agent Remuneration --> 
+                   <!--Airline Fee FI --> 
+                   <!--Airline Fee FI --> 
+                   <!--Discount Amt FI --> 
+                   <!--Discount Amt FI --> 
+                   <!--TCH VAT --> 
+                   <!--TCH VAT --> 
+                   <!--Interest Amt --> 
+                   <!--Interest Amt --> 
+                   <!--Included VAT --> 
+                   <!--Included VAT --> 
+                   <!--Total Amount --> 
+                   <tbody>
+                    <tr> 
+                     <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Total Amount</b> </td> 
+                     <td style="width:70%;padding-top:5px;"> 
+                      <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF;" width="100%"> 
+                       <tbody>
+                        <tr> 
+                         <td style="width:40%;font-family:Arial;font-size:8pt;color:#072460;" valign="top"> : INR 138145 </td> 
+                         <td style="width:60%;font-family:Arial;font-size:8pt;color:#072460;" valign="top"> &nbsp; </td> 
+                        </tr> 
+                       </tbody>
+                      </table> </td> 
+                    </tr> 
+                    <!--Total Amount --> 
+                    <!--VAT and Service Fee Starts --> 
+                    <!--VAT and Service Fee Ends  --> 
+                    <tr> 
+                     <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;<b>Issuing Airline</b></b> </td> 
+                     <td style="width:70%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : ETHIOPIAN AIRLINES </td> 
+                    </tr> 
+                    <tr> 
+                     <td style="width:30%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;Restriction(s)/Endorsements</b> </td> 
+                     <td style="width:70%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> : NON-ENDO/PENALTIES APPLY </td> 
+                    </tr> 
+                   </tbody>
+                  </table> 
+                  <!--OB Fee  Starts --> 
+                  <!--OB Fee Ends  --> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <!--Fee Total  --> 
+                   <!--Fee Total Ends --> 
+                  </table> <br>
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" style="font-family:Helvetica,sans-serif;height:100% !important;padding:0;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <tbody>
+                    <tr> 
+                     <td style="width:100%;font-family:Arial;font-size:8pt;color:#072460;padding-top:5px" valign="top"> <b>&nbsp;The fare that applies on the date of purchase is only valid for the entire itinerary and the specific travel dates mentioned on the ticket.</b> </td> 
+                    </tr>  
+                   </tbody>
+                  </table> </td> 
+                </tr> 
+                <tr> 
+                 <td align="center" width="100%"> </td> 
+                </tr> 
+                <tr> 
+                 <td align="center" width="100%"> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" align="center" style="font-family:Helvetica,sans-serif;height:100% !important;padding-left:10px;padding-top:5px;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <tbody>
+                    <tr> 
+                     <td colspan="13" valign="top" style="padding-left:5px;padding-bottom:0;font-size:8pt;font-family:Arial;color:#072460;width:100%;"> </td> 
+                    </tr> 
+                    <tr style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;"> 
+                     <td valign="top" style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;" align="left" width="100%"> </td> 
+                    </tr> 
+                   </tbody>
+                  </table> </td> 
+                </tr> 
+                <tr> 
+                 <td align="center" width="100%"> 
+                  <table border="0" cellpadding="0" cellspacing="0" height="100%" align="center" style="font-family:Helvetica,sans-serif;height:100% !important;padding-left:10px;padding-top:5px;font-size:14px;border-collapse:collapse;width:100%;background-color:#FFFFFF"> 
+                   <tbody>
+                    <tr style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:10pt;font-family:Arial;color:#072460;"> 
+                     <td valign="top" style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:10pt;font-family:Arial;color:#072460;width:30%" align="left" width="100%"> <b>GST Information</b> </td> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:70%" valign="top"> </td> 
+                    </tr> 
+                    <tr> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:30%" valign="top"> <b>GST Number</b> </td> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:70%" valign="top"> :&nbsp;22AAAAA0000A1Z5 </td> 
+                    </tr> 
+                    <tr> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:30%" valign="top"> <b>GST Address</b> </td> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:70%" valign="top"> :&nbsp;11 FLOOR ONE HORIZON CENTER/SECTOR 43 DLF PH V/MADRAS/TAM </td> 
+                    </tr> 
+                    <tr> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:30%" valign="top"> <b>GST Phone</b> </td> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:70%" valign="top"> :&nbsp;9103345229023,9107582221444 </td> 
+                    </tr> 
+                    <tr> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:30%" valign="top"> <b>GST Email</b> </td> 
+                     <td style="padding-left:5px;padding-bottom:0;padding-top:5px;background-color:#FFFFFF;font-size:8pt;font-family:Arial;color:#072460;width:70%" valign="top"> :&nbsp;<a style="color:#072460;text-decoration:none" href="mailto:GSTINFO.SABER@GMAIL.COM">GSTINFO.SABER@GMAIL.COM</a> </td> 
+                    </tr> 
+                   </tbody>
+                  </table> </td> 
+                </tr> 
+                <tr> 
+                 <td align="left" width="100%"> </td> 
+                </tr> 
+                <!--Media --> 
+                <tr> 
+                 <td align="center" width="100%"> <a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fuat.advertising.media-solutions.aaas.amadeus.com%2Fad-link%2Fv2%3Fc%3D18a10e20-02a2-4af0-84a4-dbd9fe2cd4e9&amp;data=05%7C02%7Cch.saipraveen%40amadeus.com%7Ce3a4af9c6bc04414765308de7f3a2d77%7Cb3f4f7c272ce4192aba4d6c7719b5766%7C0%7C0%7C639088085017138113%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=3mRpTp6zcYZi%2FLa7Ti%2BaH0DDsLMB6RahXizX6IJvxZc%3D&amp;reserved=0" originalsrc="https://uat.advertising.media-solutions.aaas.amadeus.com/ad-link/v2?c=18a10e20-02a2-4af0-84a4-dbd9fe2cd4e9" target="_blank"><img src="https://UAT.advertising.media-solutions.aaas.amadeus.com/ad-media/v2?c=18a10e20-02a2-4af0-84a4-dbd9fe2cd4e9&amp;data=chhTIfod3SeXOPXubun1KBOgYGKFEcBgrWpPUyOMa-m6jvyFxuUEQW8SgoGw9mi6If4pTsXUeDsA38OtMpA5ESMAy7oH4tnDPMPOg2sfxqHlWYUeexUvZnUOZxfJ0f_ezWBV6c5NuYqE9PAfZVVNxKJO3tFaFeNXttf-E7hdB9LkkjOkcBAc7hXLU5ThoDqaayO8GW5fSYHiZj1wPt-yWyUIp_ril8SNZgLmZAFF6GW14z6MwfY5zNvfVBkxcK_h1YpB" width="728" height="90"></a> </td> 
+                </tr> 
+                <!--Media  --> 
+                <!--EMDFTL  --> 
+                <!--EMDFTL  --> 
+                <!--NoticeFTL  --> 
+                <tr> 
+                 <td align="left" width="100%"> </td>
+                </tr>
+                <tr> 
+                 <td style="font-family:Arial;font-size:7pt;color:#072460;background-color:#FFFFFF;padding-top:5px;width:100%" valign="top"> <b> Flight(s) emissions 624.92 kg CO2 per total number in party<br>SOURCE: The dynamic fields coming from Travel Impact Explorer API response </b> </td> 
+                </tr> 
+                <tr> 
+                 <td style="padding-top:5px;width:100%" valign="top"> 
+                  <div style="text-align:left;border:0pt;border-style:none"> 
+                   <a style="font-family:Arial;font-size:7pt;color:;;background-color:#FFFFFF" href="https://eur01.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.icao.int%2Fenvironmental-protection%2FCarbonOffset%2FPages%2Fdefault.aspx&amp;data=05%7C02%7Cch.saipraveen%40amadeus.com%7Ce3a4af9c6bc04414765308de7f3a2d77%7Cb3f4f7c272ce4192aba4d6c7719b5766%7C0%7C0%7C639088085017420922%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&amp;sdata=kOTV6WNGSHJHfWUpFjE%2BnpwWL9qxGyYkY4sK7bwxeZo%3D&amp;reserved=0" originalsrc="http://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx">http://www.icao.int/environmental-protection/CarbonOffset/Pages/default.aspx</a>
+                  </div>  </td> 
+                </tr> 
+                <!--Notice Static Starts  --> 
+                <tr> 
+                 <td style="padding-top:0px;padding-left:0px;padding-right:0px;padding-bottom:0;padding-top:0px;width:100%;" align="Center"> 
+                  <div style="text-align:center;font-size:7pt;font-family:Arial;color:#072460;">
+                   <b>
+                    <div style="font-size:7ptpt;font-family:Arial;color:#072460;">
+                     Our company wishes you a very pleasant trip. 
+                     <br>This document establishes the creation of your electronic ticket(s) in our computer systems.
+                    </div></b>
+                  </div> </td> 
+                </tr> 
+                <!--Notice Static Ends  --> 
+                <!--SV VAT Static Starts  --> 
+                <!-- Called from Traveller.flt --> 
+                <!--SV VAT Static Ends  --> 
+                <!--LEGAL NOTICE Static Starts  --> 
+                <tr> 
+                 <td style="font-family:Arial;font-size:7pt;color:#072460;background-color:#FFFFFF;padding-top:5px;width:100%" valign="top"> <b> Carriage and other services provided by the carrier are subject to conditions of carriage, which are hereby incorporated by reference. These conditions may be obtained from the issuing carrier. The itinerary/receipt constitutes the passenger ticket for the purposes of article 3 of the Warsaw convention, except where the carrier delivers to the passenger another document complying with the requirements of article 3. Passengers on a journey involving an ultimate destination or a stop in a country other than the country of departure are advised that international treaties known as the Montreal convention, or its predecessor, the Warsaw convention, including its amendments (the Warsaw convention system), may apply to the entire journey, including any portion thereof within a country. For such passengers, the applicable treaty, including special contracts of carriage embodied in any applicable tariffs, governs and may limit the liability of the carrier. These conventions govern and may limit the liability of air carriers for death or bodily injury or loss of or damage to baggage, and for delay. </b> </td> 
+                </tr> 
+                <!--LEGAL NOTICE Static Ends  --> 
+                <!--US Mandate Starts  --> 
+                <!--US Mandate Ends  --> 
+                <!--CA Mandate Starts  --> 
+                <!--CA Mandate Ends  --> 
+                <!--Hazardous Static Starts  --> 
+                <tr> 
+                 <td style="font-family:Arial;font-size:7pt;color:#072460;background-color:#FFFFFF;padding-top:5px;width:100%" valign="top"> <b> The carriage of certain hazardous materials, like aerosols, fireworks, and flammable liquids, aboard the aircraft is forbidden. If you do not understand these restrictions, further information may be obtained from your airline. </b> </td> 
+                </tr> 
+                <!--Hazardous Static Ends  --> 
+                <!--GDPR Starts  --> 
+                <tr> 
+                 <td style="font-family:Arial;font-size:7pt;color:#072460;background-color:#FFFFFF;padding-top:5px;width:100%" valign="top"> <b> Data Protection Notice: Your personal data will be processed in accordance with the applicable carrier s privacy policy and, if your booking is made via a reservation system provider ( GDS ), with its privacy policy. These are available at http://www.iatatravelcenter.com/privacy or from the carrier or GDS directly. You should read this documentation, which applies to your booking and specifies, for example, how your personal data is collected, stored, used, disclosed and transferred. (applicable for interline carriage) </b> </td> 
+                </tr> 
+                <!--GDPR Ends  --> 
+                <!--Link Starts  --> 
+                <!--Link Ends  --> 
+                <!--Link Dynamic Starts  --> 
+                <!--Link Dynamic Ends  --> 
+                <!--Link Hyperlink Dynamic Starts  --> 
+                <!--Link Hyperlink Dynamic Ends  -->   
+                <!--NoticeFTL  --> 
+                <tr> 
+                 <td align="left" width="100%"> </td> 
+                </tr> 
+               </tbody>
+              </table> </td> 
+            </tr> 
+           </tbody>
+          </table> 
+          <!--[if (gte mso 9)|(IE)]>
+
+
+</td>
+
+
+                                                                                                                 
+
+
+</tr>
+
+
+</table>
+
+
+<![endif]-->   </td>
+        </tr>
+       </tbody>
+      </table></td>
+    </tr>
+   </tbody>
+  </table>
+ </body>
+</html>

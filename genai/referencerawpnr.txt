@@ -1,0 +1,87 @@
+RP/HEL1A27QA/HEL1A27QA            WS/RC  27MAY26/0553Z   EXWRT6
+  1.SRI/JAIM(CHD)   2.TEST/ABC(ADT)                            
+  3.TESTHAI/JAIM(ADT)(INFSRI/JAIM/06FEB26)                     
+  4  DL3991 T 11JUN 4 SEASFO HK3          1752 2019   NDC      
+  5  SQ 033 L 11JUN 4 SFOSIN HK3       I  2220 0525+2 NDC      
+  6  EY 031 Q 02AUG 7 AUHCDG HK3       A  0535 1055   *1A/E*   
+  7 APA ALTEANDC_TEST@AMADEUS.COM/S4-5                         
+  8 APA 358097230220/S4-5                                      
+  9 APE CH.SAIPRAVEEN@GMAIL.COM                                
+ 10 TK PAX OK22MAY/HEL1A27QA//ETEY/S6/P1-3                     
+ 11 TK OK22MAY/HEL1A27QA//ETEY                                 
+ 12 TK INF OK22MAY/HEL1A27QA/S4-5/P3                           
+ 13 TK PAX OK22MAY/HEL1A27QA/S4-5/P1-3                         
+ 14 SSR CTCM SQ HK1 9898848373/S4-5/P2                         
+ 15 SSR CTCM DL HK1 9898848373/S4-5/P2                         
+ 16 SSR CTCE SQ HK1 CH.SAIPRAVEEN//AMADEUS.COM/S4-5/P2         
+ 17 SSR CTCE DL HK1 CH.SAIPRAVEEN//AMADEUS.COM/S4-5/P2         
+ 18 SSR DOCS SQ HK1 ////06MAY04/M//TEST/ABC/S4-5/P2            
+ 19 SSR DOCS DL HK1 ////06MAY04/M//TEST/ABC/S4-5/P2            
+ 20 SSR FQTV SQ HK/ SQ8991253798/S4-5/P2                       
+ 21 SSR FQTV DL HK/ SQ8991253798/S4-5/P2                       
+ 22 SSR CTCM SQ HK1 9898848373/S4-5/P3                   
+23 SSR CTCM DL HK1 9898848373/S4-5/P3                   
+24 SSR CTCE SQ HK1 CH.SAIPRAVEEN//AMADEUS.COM/S4-5/P3   
+25 SSR CTCE DL HK1 CH.SAIPRAVEEN//AMADEUS.COM/S4-5/P3   
+26 SSR DOCS SQ HK1 ////10MAY23/M//TESTHAI/JAIM/S4-5/P3  
+27 SSR DOCS DL HK1 ////10MAY23/M//TESTHAI/JAIM/S4-5/P3  
+28 SSR DOCS SQ HK1 ////06FEB26/M//SRI/JAIM/S4-5/P3      
+29 SSR DOCS DL HK1 ////06FEB26/M//SRI/JAIM/S4-5/P3      
+30 SSR CTCM SQ HK1 9898848373/S4-5/P1                   
+31 SSR CTCM DL HK1 9898848373/S4-5/P1                   
+32 SSR CTCE SQ HK1 CH.SAIPRAVEEN//AMADEUS.COM/S4-5/P1   
+33 SSR CTCE DL HK1 CH.SAIPRAVEEN//AMADEUS.COM/S4-5/P1   
+34 SSR DOCS SQ HK1 ////14MAY26/X//SRI/JAIM/S4-5/P1      
+35 SSR DOCS DL HK1 ////14MAY26/X//SRI/JAIM/S4-5/P1      
+36 SSR CTCE SQ HK1 SAA..DEVMAIL//SQDEV.COM.SG/S4-5/P2   
+37 SSR CTCE DL HK1 SAA..DEVMAIL//SQDEV.COM.SG/S4-5/P2   
+38 SSR CTCM SQ HK1 6599999999/S4-5/P2                   
+39 SSR CTCM DL HK1 6599999999/S4-5/P2                   
+40 SSR DOCS SQ HK1 P//P98765//01MAR92/M/03FEB27/TEST/ABC
+      /S4-5/P2                                          
+41 SSR DOCS DL HK1 P//P98765//01MAR92/M/03FEB27/TEST/ABC
+      /S4-5/P2                                          
+42 SSR CHLD EY HK1/S6/P1                                       
+43 SSR INFT EY HK1 SRI/JAIM 06FEB26/S6/P3                      
+44 SSR OTHS 1A CLEAR DUPLICATES BY HEL 0936/27MAY26 OR EY WILL 
+      AUTO-CANCEL/S6/P2                                        
+45 SSR OTHS 1A DUPLICATE OF 8K5NEI-TL HEL 0936/27MAY26 BY EY   
+      /S6/P2                                                   
+46 SSR OTHS 1A DUPLICATE OF 8K7RAB/S6/P2                       
+47 SSR OTHS 1A DUPLICATE PNRS DETECTED BY EY/S6                
+48 SSR OTHS 1A DUPLICATE OF 8KA5YK/S6/P2                       
+49 RM NOTIFY PASSENGER PRIOR TO TICKET PURCHASE & CHECK-IN:    
+      FEDERAL LAWS FORBID THE CARRIAGE OF HAZARDOUS MATERIALS -
+      GGAMAUSHAZ/S4-5                                          
+50 RX RESTRICTED                                               
+51 FA PAX 618-2475949145/ETSQ/22MAY26/HEL1A27QA/00999876       
+      /S4-5/P2                                                 
+52 FA PAX 618-2475949146/ETSQ/22MAY26/HEL1A27QA/00999876       
+      /S4-5/P3                                                 
+53 FA INF 618-2475949144/ETSQ/22MAY26/HEL1A27QA/00999876       
+      /S4-5/P3                                                 
+54 FA PAX 618-2475949147/ETSQ/22MAY26/HEL1A27QA/00999876       
+      /S4-5/P1                                                 
+55 FA PAX 607-6320108412/ETEY/EUR469.26/22MAY26/HEL1A27QA/00999
+      876/S6/P1                                                
+56 FA PAX 607-6320108413/ETEY/EUR569.26/22MAY26/HEL1A27QA/00999
+      876/S6/P2                                                
+57 FA PAX 607-6320108414/ETEY/EUR569.26/22MAY26/HEL1A27QA/00999
+      876/S6/P3                                                
+58 FA INF 607-6320108415/ETEY/EUR146.62/22MAY26/HEL1A27QA/00999
+      876/S6/P3                                                
+59 FB PAX 0000000000 TTP/ET/RT/S6 OK ETICKET/S6/P1             
+60 FB PAX 0000000001 TTP/ET/RT/S6 OK ETICKET/S6/P2-3           
+61 FB INF 0000000002 TTP/ET/RT/S6 OK ETICKET/S6/P3             
+62 FE PAX NON ENDO/ NONREF/S6/P1                               
+63 FE PAX NON ENDO/ NONREF/S6/P2-3                             
+64 FE INF NON ENDO/ NONREF/S6/P3                               
+65 FG PAX 0000000000 PAR1A21FV/S6/P1                           
+66 FG PAX 0000000000 PAR1A21FV/S6/P2-3                         
+67 FG INF 0000000000 PAR1A21FV/S6/P3                           
+68 FM INF *M*0/S6/P3                                           
+69 FM PAX *M*0/S6/P1-3                                         
+70 FP CASH                                                     
+71 FV PAX EY/S6/P1                                             
+72 FV PAX EY/S6/P2-3                                           
+73 FV INF EY/S6/P3                                             
